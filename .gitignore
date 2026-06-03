@@ -1,0 +1,36 @@
+# dependencies
+node_modules/
+.pnp/
+.pnp.js
+
+# next.js
+.next/
+out/
+
+# production
+dist/
+.vercel/
+.wrangler/
+
+# env
+.env.local
+.env*.local
+
+# misc
+*.tsbuildinfo
+next-env.d.ts
+.DS_Store
+*.pem
+.vscode/
+.idea/
+
+# debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# reference file (to be deleted)
+outlook_service.py
+
+# lock files (keep package-lock.json, ignore others)
+pnpm-lock.yaml
